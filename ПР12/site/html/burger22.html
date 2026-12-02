@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Картинна галерея — Гамбургер-меню (Варіант 22)</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <style type="text/css">
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 1em;
+      background-color: linen;
+      color: midnightblue;
+    }
+    header {
+      background-color: slateblue;
+      color: ivory;
+      padding: 1.2em 1.5em;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+    }
+    .brand {
+      font-size: 1.3em;
+      font-weight: bold;
+    }
+    #menu-toggle {
+      display: none;
+    }
+    .burger-btn {
+      display: none;
+      font-size: 1.6em;
+      cursor: pointer;
+      color: ivory;
+      user-select: none;
+    }
+    .nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 0.5em;
+    }
+    .nav-list li {
+      position: relative;
+    }
+    .nav-list a {
+      display: block;
+      padding: 0.6em 1em;
+      color: ivory;
+      text-decoration: none;
+      font-size: 1em;
+      border-radius: 4px;
+    }
+    .nav-list a:hover {
+      background-color: darkslateblue;
+    }
+    .sub {
+      display: none;
+      list-style: none;
+      margin: 0;
+      padding: 0.3em 0;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      min-width: 12em;
+      background-color: darkslateblue;
+      z-index: 10;
+    }
+    .nav-list li:hover > .sub {
+      display: block;
+    }
+    .content {
+      max-width: 72em;
+      margin: 2em auto;
+      padding: 0 1.2em;
+    }
+    .cards {
+      display: flex;
+      gap: 1.2em;
+      flex-wrap: wrap;
+    }
+    .card {
+      flex: 1 1 16em;
+      background-color: lavender;
+      border: 2px solid royalblue;
+      padding: 1em;
+    }
+    .card img {
+      width: 100%;
+      height: 11em;
+      object-fit: cover;
+      display: block;
+      margin-bottom: 0.8em;
+      background-color: thistle;
+    }
+    footer {
+      background-color: slategray;
+      color: ivory;
+      text-align: center;
+      padding: 1.2em;
+      margin-top: 2.5em;
+      font-size: 0.9em;
+    }
+    @media screen and (max-width: 768px) {
+      .burger-btn {
+        display: block;
+      }
+      .nav-list {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background-color: slateblue;
+        padding: 0.5em 1.5em 1em;
+        z-index: 15;
+      }
+      #menu-toggle:checked ~ .nav-list {
+        display: flex;
+      }
+      .sub {
+        position: static;
+        background-color: mediumslateblue;
+        padding-left: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span class="brand">Галерея «Світло та Форма»</span>
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="burger-btn" aria-label="Меню">&#9776;</label>
+    <ul class="nav-list">
+      <li><a href="../index.html">⌂ Головна</a></li>
+      <li>
+        <a href="#works">Новини</a>
+        <ul class="sub">
+          <li><a href="#works">Нові надходження</a></li>
+          <li><a href="#works">Екскурсії</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#works">Блог</a>
+        <ul class="sub">
+          <li><a href="#works">Мона Ліза</a></li>
+          <li><a href="#works">Зоряна ніч</a></li>
+        </ul>
+      </li>
+      <li><a href="../index.html">Про галерею</a></li>
+    </ul>
+  </header>
+
+  <main class="content" id="works">
+    <h1>Сайт-візитка картинної галереї (Варіант №22)</h1>
+    <p>Зменште ширину екрану менше 768px, щоб меню перейшло у формат «гамбургер».</p>
+
+    <div class="cards">
+      <article class="card">
+        <img src="../img/mona-lisa.jpg" alt="Мона Ліза">
+        <h3>Мона Ліза</h3>
+        <p>Відомий портрет роботи Леонардо да Вінчі.</p>
+      </article>
+      <article class="card">
+        <img src="../img/starry-night.jpg" alt="Зоряна ніч">
+        <h3>Зоряна ніч</h3>
+        <p>Знакова картина Вінсента ван Гога.</p>
+      </article>
+      <article class="card">
+        <img src="../img/girl-with-pearl.jpg" alt="Дівчина з перловою сережкою">
+        <h3>Дівчина з перловою сережкою</h3>
+        <p>Відомий твір Яна Вермера.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    Автор: Khandus K | КН24, СТФК НУХТ | Варіант №22 — Сайт-візитка картинної галереї | Дата створення: <time>02-12-2026</time>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="keywords" content="Навігаційне меню, flexbox, картинна галерея">
+  <meta name="description" content="Практична робота №12">
+  <meta name="author" content="Khandus K">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практична робота №12</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" type="text/css" href="css/mystyle.css">
+</head>
+<body>
+
+  <header>
+    <h1>Картинна галерея — Навігаційне меню</h1>
+    <p>Варіант №22 — Сайт-візитка картинної галереї</p>
+  </header>
+
+  <nav aria-label="Головне меню">
+    <ul class="menu">
+      <li class="active"><a href="index.html" title="Головна">⌂</a></li>
+      <li>
+        <a href="#news">Новини</a>
+        <ul class="submenu">
+          <li><a href="#news">Відкриття виставок</a></li>
+          <li><a href="#news">Анонси лекцій</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#blog">Блог</a>
+        <ul class="submenu">
+          <li><a href="#blog">Історія полотен</a></li>
+          <li><a href="#blog">Техніки живопису</a></li>
+        </ul>
+      </li>
+      <li><a href="#about">Про мене</a></li>
+      <li><a href="html/burger22.html">Мобільне меню (Самостійна)</a></li>
+    </ul>
+  </nav>
+
+  <div class="row">
+    <aside id="about">
+      <h2>Про мене</h2>
+      <h5>Моє фото:</h5>
+      <div class="fakeimg" style="height:200px;">Зображення (avatar.png)</div>
+      <p>Khandus K, група КН24 — огляд навігаційних меню та верстки галереї.</p>
+      <h3>Експонати</h3>
+      <p>Колекція відомих творів живопису.</p>
+      <div class="fakeimg" style="height:60px;">Мона Ліза</div>
+      <div class="fakeimg" style="height:60px;">Зоряна ніч</div>
+      <div class="fakeimg" style="height:60px;">Дівчина з перловою сережкою</div>
+    </aside>
+
+    <main>
+      <article id="news">
+        <h2>ЕКСПОЗИЦІЯ ТА НОВИНИ ГАЛЕРЕЇ</h2>
+        <h5>Опис, Dec 2, 2026</h5>
+        <div class="fakeimg" style="height:200px;">Зображення експозиції</div>
+        <p>Горизонтальне та каскадне меню реалізовано за допомогою списку та flexbox.</p>
+        <p>У розділі галереї представлено відомі твори мистецтва та навігацію між сторінками.</p>
+      </article>
+      <br>
+      <article id="blog">
+        <h2>БЛОГ МИСТЕЦТВОЗНАВЦЯ</h2>
+        <h5>Опис, Dec 2, 2026</h5>
+        <div class="fakeimg" style="height:200px;">Зображення майстерні</div>
+        <p>Підменю розкриваються при наведенні на пункти «Новини» та «Блог».</p>
+        <p>Перейдіть до <a href="html/burger22.html">адаптивного меню «гамбургер»</a> для перевірки мобільного вигляду.</p>
+      </article>
+    </main>
+  </div>
+
+  <footer>
+    <h2>Footer</h2>
+    <hr style="height: 1px; background-color: silver; border-width: 0;">
+    <p style="font-size: 0.9em; text-align: center;">
+      &copy; 2026 Khandus K | КН24, СТФК НУХТ | <time>02-12-2026</time>
+    </p>
+  </footer>
+
+</body>
+</html>
